@@ -31,7 +31,7 @@ def eliminar_filas(matriz):
 
     for columna in range(columnas - 1):
 
-        # Buscar una fila con un valor diferente de cero
+        
         fila_pivote = pivote
 
         while fila_pivote < filas and matriz[fila_pivote][columna] == 0:
@@ -40,7 +40,7 @@ def eliminar_filas(matriz):
         if fila_pivote == filas:
             continue
 
-        # Intercambiar filas si es necesario
+        # Intercambiar filas
         if fila_pivote != pivote:
 
             print("Movimiento:")
@@ -94,7 +94,7 @@ def obtener_solucion(matriz):
 
     solucion = [0] * variables
 
-    # Sustitución hacia atrás
+    
     for i in range(filas - 1, -1, -1):
 
         columna_pivote = -1
@@ -155,9 +155,7 @@ def analizar_sistema(matriz):
     return "unica"
 
 
-# ==========================================
-# PROGRAMA PRINCIPAL
-# ==========================================
+
 
 print("==========================================")
 print("    SISTEMA DE ECUACIONES LINEALES")
@@ -201,9 +199,7 @@ for i in range(filas):
         break
 
 
-# ------------------------------------------
-# MATRIZ ORIGINAL
-# ------------------------------------------
+
 
 print()
 print("==========================================")
@@ -213,9 +209,7 @@ print("==========================================")
 mostrar_matriz(matriz)
 
 
-# ------------------------------------------
-# ELIMINACIÓN POR FILAS
-# ------------------------------------------
+
 
 print("==========================================")
 print("       PASOS DE ELIMINACION POR FILAS")
@@ -223,22 +217,11 @@ print("==========================================")
 print()
 
 eliminar_filas(matriz)
-
-
-# ------------------------------------------
-# MATRIZ FINAL
-# ------------------------------------------
-
 print("==========================================")
 print("          FORMA ESCALONADA FINAL")
 print("==========================================")
 
 mostrar_matriz(matriz)
-
-
-# ------------------------------------------
-# RESULTADO
-# ------------------------------------------
 
 tipo = analizar_sistema(matriz)
 
